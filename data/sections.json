@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "auto",
+  "name": "Producție Automotive",
+  "icon": "cog",
+  "kind": "Industrie",
+  "size": "companie de 2.000 de angajați",
+  "desc": "Producător auto din România: producție, calitate, R&D, inginerie de producție, logistică, financiar, HR.",
+  "depts": [
+   "Conducere",
+   "Producție",
+   "Calitate",
+   "Inginerie de producție și mentenanță",
+   "R&D",
+   "Logistică și achiziții",
+   "Financiar",
+   "HR, HSE și administrativ"
+  ],
+  "pos": [
+   {
+    "id": "ceo",
+    "parent": null,
+    "dept": "Conducere",
+    "title": "CEO / General Manager",
+    "level": "G10",
+    "g": "top",
+    "min": 55,
+    "max": 95,
+    "hc": 1
+   },
+   {
+    "id": "prod-dir",
+    "parent": "ceo",
+    "dept": "Producție",
+    "title": "Director Producție (COO)",
+    "level": "G9",
+    "g": "top",
+    "min": 30,
+    "max": 50,
+    "hc": 1
+   },
+   {
+    "id": "prod-mgr",
+    "parent": "prod-dir",
+    "dept": "Producție",
+    "title": "Manager Producție (hală / linie)",
+    "level": "G8",
+    "g": "mgr",
+    "min": 18,
+    "max": 28,
+    "hc": 8
+   },
+   {
+    "id": "prod-shift",
+    "parent": "prod-mgr",
+    "dept": "Producție",
+    "title": "Șef de secție / Shift manager",
+    "level": "G7",
+    "g": "spec",
+    "min": 12,
+    "max": 17,
+    "hc": 24
+   },
+   {
+    "id": "prod-tl",
+    "parent": "prod-shift",
+    "dept": "Producție",
+    "title": "Team leader / Supervizor",
+    "level": "G5",
+    "g": "oper",
+    "min": 7,
+    "max": 10,
+    "hc": 90
+   },
+   {
+    "id": "prod-opq",
+    "parent": "prod-tl",
+    "dept": "Producție",
+    "title": "Operator calificat",
+    "level": "G4",
+    "g": "oper",
+    "min": 5.8,
+    "max": 6.8,
+    "hc": 520
+   },
+   {
+    "id": "prod-op",
+    "parent": "prod-tl",
+    "dept": "Producție",
+    "title": "Operator linie",
+    "level": "G3",
+    "g": "oper",
+    "min": 4.8,
+    "max": 5.8,
+    "hc": 620
+   },
+   {
+    "id": "q-dir",
+    "parent": "ceo",
+    "dept": "Calitate",
+    "title": "Director Calitate",
+    "level": "G9",
+    "g": "top",
+    "min": 28,
+    "max": 45,
+    "hc": 1
+   },
+   {
+    "id": "q-mgr",
+    "parent": "q-dir",
+    "dept": "Calitate",
+    "title": "Manager Calitate (NPL / Client)",
+    "level": "G8",
+    "g": "mgr",
+    "min": 17,
+    "max": 26,
+    "hc": 4
+   },
+   {
+    "id": "q-sr",
+    "parent": "q-mgr",
+    "dept": "Calitate",
+    "title": "Inginer calitate senior (NPL, SQE)",
+    "level": "G7",
+    "g": "spec",
+    "min": 12,
+    "max": 17,
+    "hc": 10
+   },
+   {
+    "id": "q-eng",
+    "parent": "q-sr",
+    "dept": "Calitate",
+    "title": "Inginer calitate",
+    "level": "G6",
+    "g": "spec",
+    "min": 8.5,
+    "max": 12,
+    "hc": 25
+   },
+   {
+    "id": "q-insp",
+    "parent": "q-eng",
+    "dept": "Calitate",
+    "title": "Controlor / inspector calitate",
+    "level": "G4",
+    "g": "oper",
+    "min": 5.5,
+    "max": 7.5,
+    "hc": 120
+   },
+   {
+    "id": "t-dir",
+    "parent": "ceo",
+    "dept": "Inginerie de producție și mentenanță",
+    "title": "Director Inginerie de producție",
+    "level": "G9",
+    "g": "top",
+    "min": 28,
+    "max": 45,
+    "hc": 1
+   },
+   {
+    "id": "t-mgr",
+    "parent": "t-dir",
+    "dept": "Inginerie de producție și mentenanță",
+    "title": "Manager Industrializare / Mentenanță",
+    "level": "G8",
+    "g": "mgr",
+    "min": 17,
+    "max": 26,
+    "hc": 4
+   },
+   {
+    "id": "t-sr",
+    "parent": "t-mgr",
+    "dept": "Inginerie de producție și mentenanță",
+    "title": "Inginer proces / produs senior",
+    "level": "G7",
+    "g": "spec",
+    "min": 12,
+    "max": 17,
+    "hc": 20
+   },
+   {
+    "id": "t-eng",
+    "parent": "t-sr",
+    "dept": "Inginerie de producție și mentenanță",
+    "title": "Inginer proces / mentenanță",
+    "level": "G6",
+    "g": "spec",
+    "min": 8.5,
+    "max": 12.5,
+    "hc": 55
+   },
+   {
+    "id": "t-tech",
+    "parent": "t-eng",
+    "dept": "Inginerie de producție și mentenanță",
+    "title": "Tehnician mentenanță / reglor",
+    "level": "G5",
+    "g": "oper",
+    "min": 6,
+    "max": 8.5,
+    "hc": 130
+   },
+   {
+    "id": "r-dir",
+    "parent": "ceo",
+    "dept": "R&D",
+    "title": "Director R&D (CTO)",
+    "level": "G9",
+    "g": "top",
+    "min": 32,
+    "max": 50,
+    "hc": 1
+   },
+   {
+    "id": "r-hw-m",
+    "parent": "r-dir",
+    "dept": "R&D",
+    "title": "Manager R&D Hardware și optică",
+    "level": "G8",
+    "g": "mgr",
+    "min": 19,
+    "max": 30,
+    "hc": 1
+   },
+   {
+    "id": "r-hw-l",
+    "parent": "r-hw-m",
+    "dept": "R&D",
+    "title": "Lead engineer optică / electronică",
+    "level": "G7",
+    "g": "spec",
+    "min": 14,
+    "max": 20,
+    "hc": 4
+   },
+   {
+    "id": "r-hw-e",
+    "parent": "r-hw-l",
+    "dept": "R&D",
+    "title": "Inginer optică / electronică HUD",
+    "level": "G6",
+    "g": "spec",
+    "min": 9.5,
+    "max": 14,
+    "hc": 20
+   },
+   {
+    "id": "r-sw-m",
+    "parent": "r-dir",
+    "dept": "R&D",
+    "title": "Manager R&D Software și embedded",
+    "level": "G8",
+    "g": "mgr",
+    "min": 19,
+    "max": 30,
+    "hc": 1
+   },
+   {
+    "id": "r-sw-l",
+    "parent": "r-sw-m",
+    "dept": "R&D",
+    "title": "Lead engineer software / embedded",
+    "level": "G7",
+    "g": "spec",
+    "min": 14,
+    "max": 20,
+    "hc": 4
+   },
+   {
+    "id": "r-sw-e",
+    "parent": "r-sw-l",
+    "dept": "R&D",
+    "title": "Inginer embedded / software (AUTOSAR)",
+    "level": "G6",
+    "g": "spec",
+    "min": 9.5,
+    "max": 14,
+    "hc": 22
+   },
+   {
+    "id": "r-val-m",
+    "parent": "r-dir",
+    "dept": "R&D",
+    "title": "Manager Validare și testare",
+    "level": "G8",
+    "g": "mgr",
+    "min": 19,
+    "max": 30,
+    "hc": 1
+   },
+   {
+    "id": "r-val-e",
+    "parent": "r-val-m",
+    "dept": "R&D",
+    "title": "Inginer validare / testare (DV, PV)",
+    "level": "G6",
+    "g": "spec",
+    "min": 9.5,
+    "max": 14,
+    "hc": 14
+   },
+   {
+    "id": "r-lab",
+    "parent": "r-val-e",
+    "dept": "R&D",
+    "title": "Tehnician laborator / prototipuri",
+    "level": "G5",
+    "g": "oper",
+    "min": 6,
+    "max": 8.5,
+    "hc": 25
+   },
+   {
+    "id": "r-mec-m",
+    "parent": "r-dir",
+    "dept": "R&D",
+    "title": "Manager Design mecanic și NPI",
+    "level": "G8",
+    "g": "mgr",
+    "min": 19,
+    "max": 30,
+    "hc": 1
+   },
+   {
+    "id": "r-mec-l",
+    "parent": "r-mec-m",
+    "dept": "R&D",
+    "title": "Lead design mecanic",
+    "level": "G7",
+    "g": "spec",
+    "min": 14,
+    "max": 20,
+    "hc": 2
+   },
+   {
+    "id": "r-mec-e",
+    "parent": "r-mec-l",
+    "dept": "R&D",
+    "title": "Inginer design mecanic / NPI",
+    "level": "G6",
+    "g": "spec",
+    "min": 9.5,
+    "max": 14,
+    "hc": 10
+   },
+   {
+    "id": "l-dir",
+    "parent": "ceo",
+    "dept": "Logistică și achiziții",
+    "title": "Director Supply Chain",
+    "level": "G9",
+    "g": "top",
+    "min": 28,
+    "max": 42,
+    "hc": 1
+   },
+   {
+    "id": "l-mgr",
+    "parent": "l-dir",
+    "dept": "Logistică și achiziții",
+    "title": "Manager Logistică / Achiziții",
+    "level": "G8",
+    "g": "mgr",
+    "min": 16,
+    "max": 25,
+    "hc": 3
+   },
+   {
+    "id": "l-plan",
+    "parent": "l-mgr",
+    "dept": "Logistică și achiziții",
+    "title": "Planner / Buyer / Specialist",
+    "level": "G6",
+    "g": "spec",
+    "min": 8,
+    "max": 13,
+    "hc": 30
+   },
+   {
+    "id": "l-wh",
+    "parent": "l-plan",
+    "dept": "Logistică și achiziții",
+    "title": "Magaziner / operator depozit",
+    "level": "G4",
+    "g": "oper",
+    "min": 4.8,
+    "max": 6.5,
+    "hc": 126
+   },
+   {
+    "id": "f-dir",
+    "parent": "ceo",
+    "dept": "Financiar",
+    "title": "Director Financiar (CFO)",
+    "level": "G9",
+    "g": "top",
+    "min": 32,
+    "max": 50,
+    "hc": 1
+   },
+   {
+    "id": "f-mgr",
+    "parent": "f-dir",
+    "dept": "Financiar",
+    "title": "Controller / Contabil șef",
+    "level": "G8",
+    "g": "mgr",
+    "min": 17,
+    "max": 26,
+    "hc": 3
+   },
+   {
+    "id": "f-an",
+    "parent": "f-mgr",
+    "dept": "Financiar",
+    "title": "Analist / Contabil",
+    "level": "G6",
+    "g": "spec",
+    "min": 7,
+    "max": 12,
+    "hc": 46
+   },
+   {
+    "id": "h-dir",
+    "parent": "ceo",
+    "dept": "HR, HSE și administrativ",
+    "title": "Director HR",
+    "level": "G9",
+    "g": "top",
+    "min": 26,
+    "max": 40,
+    "hc": 1
+   },
+   {
+    "id": "h-mgr",
+    "parent": "h-dir",
+    "dept": "HR, HSE și administrativ",
+    "title": "Manager HR / HSE",
+    "level": "G8",
+    "g": "mgr",
+    "min": 15,
+    "max": 23,
+    "hc": 3
+   },
+   {
+    "id": "h-spec",
+    "parent": "h-mgr",
+    "dept": "HR, HSE și administrativ",
+    "title": "Specialist HR / HSE",
+    "level": "G6",
+    "g": "spec",
+    "min": 7,
+    "max": 11,
+    "hc": 26
+   },
+   {
+    "id": "h-asst",
+    "parent": "h-spec",
+    "dept": "HR, HSE și administrativ",
+    "title": "Asistent / recepție",
+    "level": "G4",
+    "g": "oper",
+    "min": 4.8,
+    "max": 6,
+    "hc": 20
+   }
+  ],
+  "src": [
+   {
+    "t": "eJobs, Ghidul salarial 2026 (inginer automotive ~6.800 lei net)",
+    "u": "https://www.zf.ro/well-wealth/cum-arata-salariile-din-inginerie-in-2026-companiile-ofera-mult-mai-23155134"
+   },
+   {
+    "t": "Revista Cariere: manager calitate 2.000–3.500 € net, director fabrică 3.000–4.500 € net (orientativ, sursă mai veche)",
+    "u": "https://revistacariere.ro/inspiratie/cover-story/cat-se-castiga-in-industria-electronicelor-auto"
+   }
+  ]
+ },
+ {
+  "id": "sec",
+  "name": "Securitate IT",
+  "icon": "lock",
+  "kind": "IT",
+  "size": "divizie de securitate",
+  "desc": "CISO → SOC, AppSec și pentest, GRC, security engineering.",
+  "depts": [
+   "Conducere",
+   "SOC și răspuns la incidente",
+   "AppSec și ofensiv",
+   "GRC și confidențialitate",
+   "Security Engineering și cloud"
+  ],
+  "pos": [
+   {
+    "id": "ceo",
+    "parent": null,
+    "dept": "Conducere",
+    "title": "CEO",
+    "level": "CEO",
+    "g": "top",
+    "min": 80,
+    "max": 140,
+    "hc": 1
+   },
+   {
+    "id": "ciso",
+    "parent": "ceo",
+    "dept": "Conducere",
+    "title": "CISO (Chief Information Security Officer)",
+    "level": "C-level",
+    "g": "top",
+    "min": 55,
+    "max": 95,
+    "hc": 1
+   },
+   {
+    "id": "soc-h",
+    "parent": "ciso",
+    "dept": "SOC și răspuns la incidente",
+    "title": "Head of SOC & Incident Response",
+    "level": "Head",
+    "g": "top",
+    "min": 40,
+    "max": 60,
+    "hc": 1
+   },
+   {
+    "id": "soc-m",
+    "parent": "soc-h",
+    "dept": "SOC și răspuns la incidente",
+    "title": "SOC Manager",
+    "level": "Manager",
+    "g": "mgr",
+    "min": 30,
+    "max": 45,
+    "hc": 2
+   },
+   {
+    "id": "soc-l",
+    "parent": "soc-m",
+    "dept": "SOC și răspuns la incidente",
+    "title": "Threat hunter / IR Lead",
+    "level": "Lead",
+    "g": "spec",
+    "min": 28,
+    "max": 40,
+    "hc": 4
+   },
+   {
+    "id": "soc-2",
+    "parent": "soc-l",
+    "dept": "SOC și răspuns la incidente",
+    "title": "SOC Analyst L2",
+    "level": "Mid",
+    "g": "spec",
+    "min": 14,
+    "max": 22,
+    "hc": 8
+   },
+   {
+    "id": "soc-1",
+    "parent": "soc-2",
+    "dept": "SOC și răspuns la incidente",
+    "title": "SOC Analyst L1",
+    "level": "Junior",
+    "g": "oper",
+    "min": 8,
+    "max": 12,
+    "hc": 12
+   },
+   {
+    "id": "app-h",
+    "parent": "ciso",
+    "dept": "AppSec și ofensiv",
+    "title": "Head of AppSec & Offensive Security",
+    "level": "Head",
+    "g": "top",
+    "min": 40,
+    "max": 60,
+    "hc": 1
+   },
+   {
+    "id": "app-a",
+    "parent": "app-h",
+    "dept": "AppSec și ofensiv",
+    "title": "Security Architect",
+    "level": "Lead",
+    "g": "spec",
+    "min": 30,
+    "max": 45,
+    "hc": 2
+   },
+   {
+    "id": "app-p",
+    "parent": "app-a",
+    "dept": "AppSec și ofensiv",
+    "title": "Penetration Tester Senior",
+    "level": "Senior",
+    "g": "spec",
+    "min": 22,
+    "max": 36,
+    "hc": 5
+   },
+   {
+    "id": "app-e",
+    "parent": "app-p",
+    "dept": "AppSec și ofensiv",
+    "title": "AppSec Engineer",
+    "level": "Mid",
+    "g": "spec",
+    "min": 14,
+    "max": 24,
+    "hc": 6
+   },
+   {
+    "id": "app-j",
+    "parent": "app-e",
+    "dept": "AppSec și ofensiv",
+    "title": "Junior Security Analyst",
+    "level": "Junior",
+    "g": "oper",
+    "min": 8,
+    "max": 12,
+    "hc": 3
+   },
+   {
+    "id": "grc-h",
+    "parent": "ciso",
+    "dept": "GRC și confidențialitate",
+    "title": "Head of GRC & Privacy",
+    "level": "Head",
+    "g": "top",
+    "min": 35,
+    "max": 55,
+    "hc": 1
+   },
+   {
+    "id": "grc-m",
+    "parent": "grc-h",
+    "dept": "GRC și confidențialitate",
+    "title": "GRC Manager",
+    "level": "Manager",
+    "g": "mgr",
+    "min": 25,
+    "max": 38,
+    "hc": 2
+   },
+   {
+    "id": "grc-s",
+    "parent": "grc-m",
+    "dept": "GRC și confidențialitate",
+    "title": "Specialist GRC / DPO",
+    "level": "Senior",
+    "g": "spec",
+    "min": 18,
+    "max": 28,
+    "hc": 4
+   },
+   {
+    "id": "grc-a",
+    "parent": "grc-s",
+    "dept": "GRC și confidențialitate",
+    "title": "Analist conformitate (ISO 27001, NIS2)",
+    "level": "Mid",
+    "g": "spec",
+    "min": 11,
+    "max": 17,
+    "hc": 5
+   },
+   {
+    "id": "se-h",
+    "parent": "ciso",
+    "dept": "Security Engineering și cloud",
+    "title": "Head of Security Engineering",
+    "level": "Head",
+    "g": "top",
+    "min": 40,
+    "max": 60,
+    "hc": 1
+   },
+   {
+    "id": "se-a",
+    "parent": "se-h",
+    "dept": "Security Engineering și cloud",
+    "title": "Cloud Security Architect",
+    "level": "Lead",
+    "g": "spec",
+    "min": 30,
+    "max": 45,
+    "hc": 2
+   },
+   {
+    "id": "se-s",
+    "parent": "se-a",
+    "dept": "Security Engineering și cloud",
+    "title": "Security Engineer Senior (IAM, rețea, endpoint)",
+    "level": "Senior",
+    "g": "spec",
+    "min": 22,
+    "max": 34,
+    "hc": 6
+   },
+   {
+    "id": "se-m",
+    "parent": "se-s",
+    "dept": "Security Engineering și cloud",
+    "title": "Security Engineer",
+    "level": "Mid",
+    "g": "spec",
+    "min": 14,
+    "max": 22,
+    "hc": 6
+   }
+  ],
+  "src": [
+   {
+    "t": "International Work Finder, Barometrul Salariilor 2026 (IT: mediană netă ~11.750 lei)",
+    "u": "https://www.revistabiz.ro/international-work-finder-topul-domeniilor-care-ofera-cele-mai-mari-salarii-din-romania/"
+   },
+   {
+    "t": "eJobs / Financiarul: IT Architect ~17.300 net, Cybersecurity peste 20.000 net, DevOps ~14.800 net",
+    "u": "https://financiarul.ro/actualitate/salarii-de-peste-20-000-de-lei-in-2026-ce-domenii-domina-piata-muncii-in-romania-si-ue/"
+   },
+   {
+    "t": "PayTable via Financiarul: seniori iOS / Java 12.000–16.000 net, juniori 5.000–7.000 net (București)",
+    "u": "https://financiarul.ro/bani/veniturile-salariale-din-sectorul-it-cresc-in-medie-cu-10/"
+   },
+   {
+    "t": "Folositor.ro: DevOps ~15.500 brut ≈ 12.150 net",
+    "u": "https://folositor.ro/ghid/cat-castiga-un-devops-in-romania-2026"
+   }
+  ]
+ },
+ {
+  "id": "bigdata",
+  "name": "Big Data",
+  "icon": "chart",
+  "kind": "IT",
+  "size": "divizie de date",
+  "desc": "CDO → data engineering, platformă de date, analytics, guvernanță.",
+  "depts": [
+   "Conducere",
+   "Data Engineering",
+   "Platformă de date",
+   "Analytics și BI",
+   "Guvernanță și calitatea datelor"
+  ],
+  "pos": [
+   {
+    "id": "ceo",
+    "parent": null,
+    "dept": "Conducere",
+    "title": "CEO",
+    "level": "CEO",
+    "g": "top",
+    "min": 80,
+    "max": 140,
+    "hc": 1
+   },
+   {
+    "id": "cdo",
+    "parent": "ceo",
+    "dept": "Conducere",
+    "title": "CDO (Chief Data Officer)",
+    "level": "C-level",
+    "g": "top",
+    "min": 55,
+    "max": 95,
+    "hc": 1
+   },
+   {
+    "id": "de-h",
+    "parent": "cdo",
+    "dept": "Data Engineering",
+    "title": "Head of Data Engineering",
+    "level": "Head",
+    "g": "top",
+    "min": 40,
+    "max": 60,
+    "hc": 1
+   },
+   {
+    "id": "de-m",
+    "parent": "de-h",
+    "dept": "Data Engineering",
+    "title": "Engineering Manager",
+    "level": "Manager",
+    "g": "mgr",
+    "min": 32,
+    "max": 48,
+    "hc": 3
+   },
+   {
+    "id": "de-l",
+    "parent": "de-m",
+    "dept": "Data Engineering",
+    "title": "Staff / Principal Data Engineer",
+    "level": "Lead",
+    "g": "spec",
+    "min": 30,
+    "max": 45,
+    "hc": 5
+   },
+   {
+    "id": "de-s",
+    "parent": "de-l",
+    "dept": "Data Engineering",
+    "title": "Senior Data Engineer (Spark, Kafka)",
+    "level": "Senior",
+    "g": "spec",
+    "min": 20,
+    "max": 30,
+    "hc": 18
+   },
+   {
+    "id": "de-e",
+    "parent": "de-s",
+    "dept": "Data Engineering",
+    "title": "Data Engineer",
+    "level": "Mid",
+    "g": "spec",
+    "min": 12,
+    "max": 19,
+    "hc": 20
+   },
+   {
+    "id": "de-j",
+    "parent": "de-e",
+    "dept": "Data Engineering",
+    "title": "Junior Data Engineer",
+    "level": "Junior",
+    "g": "oper",
+    "min": 8,
+    "max": 12,
+    "hc": 10
+   },
+   {
+    "id": "dp-h",
+    "parent": "cdo",
+    "dept": "Platformă de date",
+    "title": "Head of Data Platform",
+    "level": "Head",
+    "g": "top",
+    "min": 40,
+    "max": 60,
+    "hc": 1
+   },
+   {
+    "id": "dp-a",
+    "parent": "dp-h",
+    "dept": "Platformă de date",
+    "title": "Data Platform Architect (lakehouse)",
+    "level": "Lead",
+    "g": "spec",
+    "min": 32,
+    "max": 46,
+    "hc": 3
+   },
+   {
+    "id": "dp-s",
+    "parent": "dp-a",
+    "dept": "Platformă de date",
+    "title": "DataOps Engineer Senior",
+    "level": "Senior",
+    "g": "spec",
+    "min": 20,
+    "max": 30,
+    "hc": 8
+   },
+   {
+    "id": "dp-e",
+    "parent": "dp-s",
+    "dept": "Platformă de date",
+    "title": "DataOps Engineer",
+    "level": "Mid",
+    "g": "spec",
+    "min": 13,
+    "max": 19,
+    "hc": 8
+   },
+   {
+    "id": "bi-h",
+    "parent": "cdo",
+    "dept": "Analytics și BI",
+    "title": "Head of Analytics & BI",
+    "level": "Head",
+    "g": "top",
+    "min": 35,
+    "max": 55,
+    "hc": 1
+   },
+   {
+    "id": "bi-m",
+    "parent": "bi-h",
+    "dept": "Analytics și BI",
+    "title": "Analytics Manager",
+    "level": "Manager",
+    "g": "mgr",
+    "min": 26,
+    "max": 40,
+    "hc": 2
+   },
+   {
+    "id": "bi-s",
+    "parent": "bi-m",
+    "dept": "Analytics și BI",
+    "title": "Senior Data Analyst / BI Developer",
+    "level": "Senior",
+    "g": "spec",
+    "min": 17,
+    "max": 26,
+    "hc": 10
+   },
+   {
+    "id": "bi-e",
+    "parent": "bi-s",
+    "dept": "Analytics și BI",
+    "title": "Data Analyst",
+    "level": "Mid",
+    "g": "spec",
+    "min": 10,
+    "max": 16,
+    "hc": 12
+   },
+   {
+    "id": "bi-j",
+    "parent": "bi-e",
+    "dept": "Analytics și BI",
+    "title": "Junior Data Analyst",
+    "level": "Junior",
+    "g": "oper",
+    "min": 7,
+    "max": 10,
+    "hc": 6
+   },
+   {
+    "id": "gv-h",
+    "parent": "cdo",
+    "dept": "Guvernanță și calitatea datelor",
+    "title": "Head of Data Governance",
+    "level": "Head",
+    "g": "top",
+    "min": 35,
+    "max": 55,
+    "hc": 1
+   },
+   {
+    "id": "gv-l",
+    "parent": "gv-h",
+    "dept": "Guvernanță și calitatea datelor",
+    "title": "Data Steward / Governance Lead",
+    "level": "Lead",
+    "g": "spec",
+    "min": 24,
+    "max": 36,
+    "hc": 2
+   },
+   {
+    "id": "gv-a",
+    "parent": "gv-l",
+    "dept": "Guvernanță și calitatea datelor",
+    "title": "Data Quality Analyst",
+    "level": "Mid",
+    "g": "spec",
+    "min": 11,
+    "max": 17,
+    "hc": 6
+   }
+  ],
+  "src": [
+   {
+    "t": "International Work Finder, Barometrul Salariilor 2026 (IT: mediană netă ~11.750 lei)",
+    "u": "https://www.revistabiz.ro/international-work-finder-topul-domeniilor-care-ofera-cele-mai-mari-salarii-din-romania/"
+   },
+   {
+    "t": "eJobs / Financiarul: IT Architect ~17.300 net, Cybersecurity peste 20.000 net, DevOps ~14.800 net",
+    "u": "https://financiarul.ro/actualitate/salarii-de-peste-20-000-de-lei-in-2026-ce-domenii-domina-piata-muncii-in-romania-si-ue/"
+   },
+   {
+    "t": "PayTable via Financiarul: seniori iOS / Java 12.000–16.000 net, juniori 5.000–7.000 net (București)",
+    "u": "https://financiarul.ro/bani/veniturile-salariale-din-sectorul-it-cresc-in-medie-cu-10/"
+   },
+   {
+    "t": "Folositor.ro: DevOps ~15.500 brut ≈ 12.150 net",
+    "u": "https://folositor.ro/ghid/cat-castiga-un-devops-in-romania-2026"
+   }
+  ]
+ },
+ {
+  "id": "apple",
+  "name": "Aplicații Apple",
+  "icon": "phone",
+  "kind": "IT",
+  "size": "divizie de aplicații Apple",
+  "desc": "iOS, iPadOS, macOS, watchOS, visionOS: engineering, design, QA și lansare.",
+  "depts": [
+   "Conducere",
+   "iOS și iPadOS",
+   "macOS, watchOS și visionOS",
+   "Design (Apple HIG)",
+   "QA și lansare",
+   "Mobile DevOps"
+  ],
+  "pos": [
+   {
+    "id": "ceo",
+    "parent": null,
+    "dept": "Conducere",
+    "title": "CEO",
+    "level": "CEO",
+    "g": "top",
+    "min": 80,
+    "max": 140,
+    "hc": 1
+   },
+   {
+    "id": "cto",
+    "parent": "ceo",
+    "dept": "Conducere",
+    "title": "CTO",
+    "level": "C-level",
+    "g": "top",
+    "min": 60,
+    "max": 100,
+    "hc": 1
+   },
+   {
+    "id": "ios-h",
+    "parent": "cto",
+    "dept": "iOS și iPadOS",
+    "title": "Head of Apple Platform Engineering",
+    "level": "Head",
+    "g": "top",
+    "min": 42,
+    "max": 65,
+    "hc": 1
+   },
+   {
+    "id": "ios-m",
+    "parent": "ios-h",
+    "dept": "iOS și iPadOS",
+    "title": "Engineering Manager",
+    "level": "Manager",
+    "g": "mgr",
+    "min": 32,
+    "max": 48,
+    "hc": 3
+   },
+   {
+    "id": "ios-l",
+    "parent": "ios-m",
+    "dept": "iOS și iPadOS",
+    "title": "Principal / Lead iOS Engineer",
+    "level": "Lead",
+    "g": "spec",
+    "min": 30,
+    "max": 42,
+    "hc": 4
+   },
+   {
+    "id": "ios-s",
+    "parent": "ios-l",
+    "dept": "iOS și iPadOS",
+    "title": "Senior iOS Developer (Swift, SwiftUI)",
+    "level": "Senior",
+    "g": "spec",
+    "min": 20,
+    "max": 29,
+    "hc": 14
+   },
+   {
+    "id": "ios-e",
+    "parent": "ios-s",
+    "dept": "iOS și iPadOS",
+    "title": "iOS Developer",
+    "level": "Mid",
+    "g": "spec",
+    "min": 12,
+    "max": 19,
+    "hc": 14
+   },
+   {
+    "id": "ios-j",
+    "parent": "ios-e",
+    "dept": "iOS și iPadOS",
+    "title": "Junior iOS Developer",
+    "level": "Junior",
+    "g": "oper",
+    "min": 8,
+    "max": 12,
+    "hc": 6
+   },
+   {
+    "id": "mac-l",
+    "parent": "ios-h",
+    "dept": "macOS, watchOS și visionOS",
+    "title": "Tech Lead macOS / Swift",
+    "level": "Lead",
+    "g": "spec",
+    "min": 30,
+    "max": 42,
+    "hc": 2
+   },
+   {
+    "id": "mac-s",
+    "parent": "mac-l",
+    "dept": "macOS, watchOS și visionOS",
+    "title": "Senior Swift Developer",
+    "level": "Senior",
+    "g": "spec",
+    "min": 20,
+    "max": 29,
+    "hc": 6
+   },
+   {
+    "id": "mac-e",
+    "parent": "mac-s",
+    "dept": "macOS, watchOS și visionOS",
+    "title": "Developer macOS / watchOS",
+    "level": "Mid",
+    "g": "spec",
+    "min": 12,
+    "max": 19,
+    "hc": 6
+   },
+   {
+    "id": "ds-h",
+    "parent": "cto",
+    "dept": "Design (Apple HIG)",
+    "title": "Head of Design",
+    "level": "Head",
+    "g": "top",
+    "min": 36,
+    "max": 55,
+    "hc": 1
+   },
+   {
+    "id": "ds-l",
+    "parent": "ds-h",
+    "dept": "Design (Apple HIG)",
+    "title": "Lead UX / UI Designer",
+    "level": "Lead",
+    "g": "spec",
+    "min": 24,
+    "max": 36,
+    "hc": 2
+   },
+   {
+    "id": "ds-p",
+    "parent": "ds-l",
+    "dept": "Design (Apple HIG)",
+    "title": "Product Designer",
+    "level": "Mid",
+    "g": "spec",
+    "min": 14,
+    "max": 24,
+    "hc": 6
+   },
+   {
+    "id": "qa-m",
+    "parent": "ios-h",
+    "dept": "QA și lansare",
+    "title": "QA Manager",
+    "level": "Manager",
+    "g": "mgr",
+    "min": 25,
+    "max": 38,
+    "hc": 1
+   },
+   {
+    "id": "qa-s",
+    "parent": "qa-m",
+    "dept": "QA și lansare",
+    "title": "QA Automation Engineer (XCUITest)",
+    "level": "Senior",
+    "g": "spec",
+    "min": 16,
+    "max": 26,
+    "hc": 6
+   },
+   {
+    "id": "qa-e",
+    "parent": "qa-s",
+    "dept": "QA și lansare",
+    "title": "QA Engineer",
+    "level": "Mid",
+    "g": "spec",
+    "min": 9,
+    "max": 15,
+    "hc": 8
+   },
+   {
+    "id": "rel",
+    "parent": "qa-m",
+    "dept": "QA și lansare",
+    "title": "Release & App Store Manager",
+    "level": "Senior",
+    "g": "spec",
+    "min": 17,
+    "max": 26,
+    "hc": 1
+   },
+   {
+    "id": "mdo",
+    "parent": "ios-h",
+    "dept": "Mobile DevOps",
+    "title": "Mobile DevOps Engineer (Fastlane, Xcode Cloud)",
+    "level": "Senior",
+    "g": "spec",
+    "min": 20,
+    "max": 30,
+    "hc": 3
+   }
+  ],
+  "src": [
+   {
+    "t": "International Work Finder, Barometrul Salariilor 2026 (IT: mediană netă ~11.750 lei)",
+    "u": "https://www.revistabiz.ro/international-work-finder-topul-domeniilor-care-ofera-cele-mai-mari-salarii-din-romania/"
+   },
+   {
+    "t": "eJobs / Financiarul: IT Architect ~17.300 net, Cybersecurity peste 20.000 net, DevOps ~14.800 net",
+    "u": "https://financiarul.ro/actualitate/salarii-de-peste-20-000-de-lei-in-2026-ce-domenii-domina-piata-muncii-in-romania-si-ue/"
+   },
+   {
+    "t": "PayTable via Financiarul: seniori iOS / Java 12.000–16.000 net, juniori 5.000–7.000 net (București)",
+    "u": "https://financiarul.ro/bani/veniturile-salariale-din-sectorul-it-cresc-in-medie-cu-10/"
+   },
+   {
+    "t": "Folositor.ro: DevOps ~15.500 brut ≈ 12.150 net",
+    "u": "https://folositor.ro/ghid/cat-castiga-un-devops-in-romania-2026"
+   }
+  ]
+ },
+ {
+  "id": "cloud",
+  "name": "Cloud & DevOps",
+  "icon": "cloud",
+  "kind": "IT",
+  "size": "divizie de infrastructură",
+  "desc": "CTO → platform, SRE, arhitectură cloud și FinOps, NOC.",
+  "depts": [
+   "Conducere",
+   "Platform și DevOps",
+   "SRE și observabilitate",
+   "Arhitectură cloud și FinOps",
+   "NOC și suport infrastructură"
+  ],
+  "pos": [
+   {
+    "id": "ceo",
+    "parent": null,
+    "dept": "Conducere",
+    "title": "CEO",
+    "level": "CEO",
+    "g": "top",
+    "min": 80,
+    "max": 140,
+    "hc": 1
+   },
+   {
+    "id": "cto",
+    "parent": "ceo",
+    "dept": "Conducere",
+    "title": "CTO",
+    "level": "C-level",
+    "g": "top",
+    "min": 60,
+    "max": 100,
+    "hc": 1
+   },
+   {
+    "id": "pl-h",
+    "parent": "cto",
+    "dept": "Platform și DevOps",
+    "title": "Head of Platform Engineering",
+    "level": "Head",
+    "g": "top",
+    "min": 42,
+    "max": 65,
+    "hc": 1
+   },
+   {
+    "id": "pl-m",
+    "parent": "pl-h",
+    "dept": "Platform și DevOps",
+    "title": "DevOps Manager",
+    "level": "Manager",
+    "g": "mgr",
+    "min": 32,
+    "max": 46,
+    "hc": 2
+   },
+   {
+    "id": "pl-l",
+    "parent": "pl-m",
+    "dept": "Platform și DevOps",
+    "title": "Principal / Lead DevOps Engineer",
+    "level": "Lead",
+    "g": "spec",
+    "min": 30,
+    "max": 42,
+    "hc": 4
+   },
+   {
+    "id": "pl-s",
+    "parent": "pl-l",
+    "dept": "Platform și DevOps",
+    "title": "Senior DevOps / Cloud Engineer",
+    "level": "Senior",
+    "g": "spec",
+    "min": 20,
+    "max": 29,
+    "hc": 14
+   },
+   {
+    "id": "pl-e",
+    "parent": "pl-s",
+    "dept": "Platform și DevOps",
+    "title": "DevOps Engineer",
+    "level": "Mid",
+    "g": "spec",
+    "min": 13,
+    "max": 20,
+    "hc": 14
+   },
+   {
+    "id": "pl-j",
+    "parent": "pl-e",
+    "dept": "Platform și DevOps",
+    "title": "Junior DevOps Engineer",
+    "level": "Junior",
+    "g": "oper",
+    "min": 8,
+    "max": 12,
+    "hc": 6
+   },
+   {
+    "id": "sr-h",
+    "parent": "cto",
+    "dept": "SRE și observabilitate",
+    "title": "Head of SRE",
+    "level": "Head",
+    "g": "top",
+    "min": 40,
+    "max": 60,
+    "hc": 1
+   },
+   {
+    "id": "sr-l",
+    "parent": "sr-h",
+    "dept": "SRE și observabilitate",
+    "title": "SRE Lead",
+    "level": "Lead",
+    "g": "spec",
+    "min": 29,
+    "max": 41,
+    "hc": 3
+   },
+   {
+    "id": "sr-s",
+    "parent": "sr-l",
+    "dept": "SRE și observabilitate",
+    "title": "Senior SRE",
+    "level": "Senior",
+    "g": "spec",
+    "min": 21,
+    "max": 31,
+    "hc": 8
+   },
+   {
+    "id": "sr-e",
+    "parent": "sr-s",
+    "dept": "SRE și observabilitate",
+    "title": "SRE Engineer",
+    "level": "Mid",
+    "g": "spec",
+    "min": 13,
+    "max": 20,
+    "hc": 8
+   },
+   {
+    "id": "ar-a",
+    "parent": "cto",
+    "dept": "Arhitectură cloud și FinOps",
+    "title": "Principal Cloud Architect",
+    "level": "Lead",
+    "g": "spec",
+    "min": 33,
+    "max": 48,
+    "hc": 3
+   },
+   {
+    "id": "ar-f",
+    "parent": "ar-a",
+    "dept": "Arhitectură cloud și FinOps",
+    "title": "FinOps Analyst",
+    "level": "Mid",
+    "g": "spec",
+    "min": 13,
+    "max": 20,
+    "hc": 3
+   },
+   {
+    "id": "no-m",
+    "parent": "cto",
+    "dept": "NOC și suport infrastructură",
+    "title": "NOC Manager",
+    "level": "Manager",
+    "g": "mgr",
+    "min": 22,
+    "max": 34,
+    "hc": 1
+   },
+   {
+    "id": "no-2",
+    "parent": "no-m",
+    "dept": "NOC și suport infrastructură",
+    "title": "NOC / Support Engineer L2",
+    "level": "Mid",
+    "g": "spec",
+    "min": 9,
+    "max": 15,
+    "hc": 8
+   },
+   {
+    "id": "no-1",
+    "parent": "no-2",
+    "dept": "NOC și suport infrastructură",
+    "title": "NOC / Support Engineer L1",
+    "level": "Junior",
+    "g": "oper",
+    "min": 6.5,
+    "max": 9,
+    "hc": 10
+   }
+  ],
+  "src": [
+   {
+    "t": "International Work Finder, Barometrul Salariilor 2026 (IT: mediană netă ~11.750 lei)",
+    "u": "https://www.revistabiz.ro/international-work-finder-topul-domeniilor-care-ofera-cele-mai-mari-salarii-din-romania/"
+   },
+   {
+    "t": "eJobs / Financiarul: IT Architect ~17.300 net, Cybersecurity peste 20.000 net, DevOps ~14.800 net",
+    "u": "https://financiarul.ro/actualitate/salarii-de-peste-20-000-de-lei-in-2026-ce-domenii-domina-piata-muncii-in-romania-si-ue/"
+   },
+   {
+    "t": "PayTable via Financiarul: seniori iOS / Java 12.000–16.000 net, juniori 5.000–7.000 net (București)",
+    "u": "https://financiarul.ro/bani/veniturile-salariale-din-sectorul-it-cresc-in-medie-cu-10/"
+   },
+   {
+    "t": "Folositor.ro: DevOps ~15.500 brut ≈ 12.150 net",
+    "u": "https://folositor.ro/ghid/cat-castiga-un-devops-in-romania-2026"
+   }
+  ]
+ },
+ {
+  "id": "ai",
+  "name": "AI & Machine Learning",
+  "icon": "spark",
+  "kind": "IT",
+  "size": "divizie de AI",
+  "desc": "Chief AI Officer → ML engineering, cercetare, MLOps, produs AI.",
+  "depts": [
+   "Conducere",
+   "ML Engineering",
+   "Cercetare și Data Science",
+   "MLOps și platformă AI",
+   "Produs AI și AI responsabil"
+  ],
+  "pos": [
+   {
+    "id": "ceo",
+    "parent": null,
+    "dept": "Conducere",
+    "title": "CEO",
+    "level": "CEO",
+    "g": "top",
+    "min": 80,
+    "max": 140,
+    "hc": 1
+   },
+   {
+    "id": "caio",
+    "parent": "ceo",
+    "dept": "Conducere",
+    "title": "Chief AI Officer / VP AI",
+    "level": "C-level",
+    "g": "top",
+    "min": 55,
+    "max": 95,
+    "hc": 1
+   },
+   {
+    "id": "ml-h",
+    "parent": "caio",
+    "dept": "ML Engineering",
+    "title": "Head of ML Engineering",
+    "level": "Head",
+    "g": "top",
+    "min": 42,
+    "max": 65,
+    "hc": 1
+   },
+   {
+    "id": "ml-m",
+    "parent": "ml-h",
+    "dept": "ML Engineering",
+    "title": "ML Engineering Manager",
+    "level": "Manager",
+    "g": "mgr",
+    "min": 32,
+    "max": 48,
+    "hc": 2
+   },
+   {
+    "id": "ml-l",
+    "parent": "ml-m",
+    "dept": "ML Engineering",
+    "title": "Staff ML Engineer",
+    "level": "Lead",
+    "g": "spec",
+    "min": 33,
+    "max": 48,
+    "hc": 4
+   },
+   {
+    "id": "ml-s",
+    "parent": "ml-l",
+    "dept": "ML Engineering",
+    "title": "Senior ML Engineer",
+    "level": "Senior",
+    "g": "spec",
+    "min": 22,
+    "max": 34,
+    "hc": 10
+   },
+   {
+    "id": "ml-e",
+    "parent": "ml-s",
+    "dept": "ML Engineering",
+    "title": "ML Engineer",
+    "level": "Mid",
+    "g": "spec",
+    "min": 14,
+    "max": 22,
+    "hc": 10
+   },
+   {
+    "id": "ml-j",
+    "parent": "ml-e",
+    "dept": "ML Engineering",
+    "title": "Junior ML Engineer",
+    "level": "Junior",
+    "g": "oper",
+    "min": 9,
+    "max": 13,
+    "hc": 4
+   },
+   {
+    "id": "rs-h",
+    "parent": "caio",
+    "dept": "Cercetare și Data Science",
+    "title": "Head of Research",
+    "level": "Head",
+    "g": "top",
+    "min": 42,
+    "max": 65,
+    "hc": 1
+   },
+   {
+    "id": "rs-l",
+    "parent": "rs-h",
+    "dept": "Cercetare și Data Science",
+    "title": "Principal Scientist",
+    "level": "Lead",
+    "g": "spec",
+    "min": 34,
+    "max": 50,
+    "hc": 3
+   },
+   {
+    "id": "rs-s",
+    "parent": "rs-l",
+    "dept": "Cercetare și Data Science",
+    "title": "Senior Data Scientist",
+    "level": "Senior",
+    "g": "spec",
+    "min": 21,
+    "max": 32,
+    "hc": 8
+   },
+   {
+    "id": "rs-e",
+    "parent": "rs-s",
+    "dept": "Cercetare și Data Science",
+    "title": "Data Scientist",
+    "level": "Mid",
+    "g": "spec",
+    "min": 13,
+    "max": 20,
+    "hc": 8
+   },
+   {
+    "id": "mo-l",
+    "parent": "caio",
+    "dept": "MLOps și platformă AI",
+    "title": "MLOps Lead",
+    "level": "Lead",
+    "g": "spec",
+    "min": 30,
+    "max": 42,
+    "hc": 2
+   },
+   {
+    "id": "mo-s",
+    "parent": "mo-l",
+    "dept": "MLOps și platformă AI",
+    "title": "Senior MLOps Engineer",
+    "level": "Senior",
+    "g": "spec",
+    "min": 21,
+    "max": 31,
+    "hc": 6
+   },
+   {
+    "id": "mo-e",
+    "parent": "mo-s",
+    "dept": "MLOps și platformă AI",
+    "title": "MLOps Engineer",
+    "level": "Mid",
+    "g": "spec",
+    "min": 13,
+    "max": 20,
+    "hc": 4
+   },
+   {
+    "id": "pm-m",
+    "parent": "caio",
+    "dept": "Produs AI și AI responsabil",
+    "title": "AI Product Manager",
+    "level": "Manager",
+    "g": "mgr",
+    "min": 28,
+    "max": 42,
+    "hc": 3
+   },
+   {
+    "id": "pm-r",
+    "parent": "pm-m",
+    "dept": "Produs AI și AI responsabil",
+    "title": "Specialist Responsible AI / etică",
+    "level": "Senior",
+    "g": "spec",
+    "min": 18,
+    "max": 28,
+    "hc": 2
+   }
+  ],
+  "src": [
+   {
+    "t": "International Work Finder, Barometrul Salariilor 2026 (IT: mediană netă ~11.750 lei)",
+    "u": "https://www.revistabiz.ro/international-work-finder-topul-domeniilor-care-ofera-cele-mai-mari-salarii-din-romania/"
+   },
+   {
+    "t": "eJobs / Financiarul: IT Architect ~17.300 net, Cybersecurity peste 20.000 net, DevOps ~14.800 net",
+    "u": "https://financiarul.ro/actualitate/salarii-de-peste-20-000-de-lei-in-2026-ce-domenii-domina-piata-muncii-in-romania-si-ue/"
+   },
+   {
+    "t": "PayTable via Financiarul: seniori iOS / Java 12.000–16.000 net, juniori 5.000–7.000 net (București)",
+    "u": "https://financiarul.ro/bani/veniturile-salariale-din-sectorul-it-cresc-in-medie-cu-10/"
+   },
+   {
+    "t": "Folositor.ro: DevOps ~15.500 brut ≈ 12.150 net",
+    "u": "https://folositor.ro/ghid/cat-castiga-un-devops-in-romania-2026"
+   }
+  ]
+ }
+]

@@ -8,3 +8,7 @@ Secțiuni: Producție Automotive (2.000 angajați, cu R&D), Securitate IT, Big D
 - Reconstruire: `python3 scripts/build.py` produce `index.html` (self-contained)
 - Publicare: workflow-ul copiază `main` pe `gh-pages` la fiecare push
 - Intervalele salariale sunt estimări orientative din repere publice de piață
+
+## v1.1 (2026-12-17)
+
+Standard vizual Dashivo: logo fin în meniu, meniu îngust, iconițe mici, fără texte tăiate, favicon propriu și doar numele aplicației în tab (`standard.css`).

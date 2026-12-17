@@ -4,25 +4,25 @@ import json, base64, pathlib, datetime
 R = pathlib.Path(__file__).resolve().parent.parent
 rd = lambda p: (R / p).read_text(encoding='utf-8')
 sections = json.load(open(R/'data/sections.json', encoding='utf-8'))
-meta = {'version': '1.0', 'updated': '09.12.2026'}
-css = '\n'.join(rd(f'src/{f}') for f in ['fonts.css', 'dashivo/styles.css', 'dashivo/themes.css', 'dashivo/shell.css', 'app.css'])
+meta = {'version': '1.1', 'updated': '09.12.2026'}
+css = '\n'.join(rd(f'src/{f}') for f in ['fonts.css', 'dashivo/styles.css', 'dashivo/themes.css', 'dashivo/shell.css', 'app.css', 'dashivo/standard.css'])
 js = '\n'.join(rd(f'src/js/{f}') for f in sorted(p.name for p in (R/'src/js').glob('*.js')))
 logo = 'data:image/png;base64,' + base64.b64encode((R/'src/dashivo/assets/logo.png').read_bytes()).decode()
 dj = lambda o: json.dumps(o, ensure_ascii=False).replace('</', '<\\/')
 html = f'''<!DOCTYPE html>
 <html lang="ro" data-theme="dashivo"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Dashivo Organigrame</title><meta name="theme-color" content="#c8000a">
-<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>Organigrame</title><meta name="theme-color" content="#c8000a">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTUiIGZpbGw9IiNjODAwMGEiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjI0IiB5PSIxMiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjExIiByeD0iMyIvPjxyZWN0IHg9IjExIiB5PSI0MSIgd2lkdGg9IjE2IiBoZWlnaHQ9IjExIiByeD0iMyIvPjxyZWN0IHg9IjM3IiB5PSI0MSIgd2lkdGg9IjE2IiBoZWlnaHQ9IjExIiByeD0iMyIvPjxwYXRoIGQ9Ik0zMiAyM3Y5TTE5IDQxdi05aDI2djkiLz48L2c+PC9zdmc+"><link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <style>{css}</style></head><body>
 <div class="app"><div class="back" id="back" onclick="closeSide()"></div><aside class="side" id="side" aria-label="Navigare principală"></aside>
 <div class="main"><header class="top" id="top"></header><main id="view" tabindex="-1"></main></div></div>
-<script>window.__SECTIONS__={dj(sections)};window.__META__={dj(meta)};window.__LOGO__={dj(logo)};</script>
+<script>window.__SECTIONS__={dj(sections)};window.__META__={dj(meta)};window.__LOGO__={dj(logo)};window.__LOGOW__={dj('data:image/png;base64,' + base64.b64encode((R/'src/dashivo/assets/logo-white.png').read_bytes()).decode())};</script>
 <script>{js}</script></body></html>'''
 (R/'index.html').write_text(html, encoding='utf-8')
 (R/'.nojekyll').write_text('')
-(R/'manifest.webmanifest').write_text(json.dumps({'name': 'Dashivo Organigrame', 'short_name': 'Organigrame', 'start_url': './', 'display': 'standalone', 'background_color': '#f6f4f2', 'theme_color': '#c8000a', 'lang': 'ro',
+(R/'manifest.webmanifest').write_text(json.dumps({'name': 'Organigrame', 'short_name': 'Organigrame', 'start_url': './', 'display': 'standalone', 'background_color': '#f6f4f2', 'theme_color': '#c8000a', 'lang': 'ro',
   'icons': [{'src': 'icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': 'icons/icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any maskable'}]}, ensure_ascii=False, indent=1))
 ver = datetime.datetime.utcnow().strftime('%Y%m%d%H%M')
 (R/'sw.js').write_text(f"""const C='dashivo-organigrame-{ver}';

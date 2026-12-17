@@ -18,7 +18,7 @@ function buildShell() {
   });
   nav.append(h('div', { class: 'nav-g' }, 'SISTEM'), h('a', { href: '#/setari', 'data-k': 'setari', onclick: closeSide }, ic('cog2'), h('span', {}, 'Setări')));
   side.replaceChildren(h('button', { class: 'ico-btn side-close', 'aria-label': 'Închide meniul', onclick: closeSide }, ic('x')),
-    h('div', { class: 'brand' }, h('div', { class: 'brand-logo' }, h('img', { src: window.__LOGO__, alt: 'Dashivo' })), h('div', { class: 'brand-app' }, 'ORGANIGRAME')), nav,
+    h('div', { class: 'brand' }, h('div', { class: 'brand-logo' }, h('img', { class: 'logo-white', src: window.__LOGOW__, alt: 'Dashivo' })), h('div', { class: 'brand-app' }, 'ORGANIGRAME')), nav,
     h('div', { class: 'side-foot' }, 'DASHIVO', h('br'), 'ORGANIGRAME · v' + META.version));
   const pop = h('div', { class: 'pop', id: 'theme-pop' });
   const drawPop = () => pop.replaceChildren(h('div', { class: 'pop-t' }, 'Alege designul'), THEMES.map(t => h('button', { class: 'ti' + (S.theme === t.id ? ' on' : ''), onclick: () => { applyTheme(t.id); drawPop(); pop.classList.remove('on'); } }, h('b', {}, t.name), h('small', {}, t.desc))));
@@ -40,7 +40,7 @@ function render() {
   } catch (e) { console.error(e); res = { title: 'Eroare', sub: '', el: h('div', { class: 'page' }, h('div', { class: 'card' }, 'A apărut o eroare: ' + e.message)) }; }
   const y = scrollY;
   $('#view').replaceChildren(res.el); $('#ttl-h').textContent = res.title; $('#ttl-p').textContent = res.sub || '';
-  document.title = res.title + ' · Dashivo Organigrame';
+  document.title = 'Organigrame';
   const key = r.page === 's' ? 's:' + r.sec.id : r.page || 'home';
   $$('.nav > a').forEach(a => a.classList.toggle('on', a.dataset.k === key));
   $$('.subnav').forEach(el => { const open = r.page === 's' && el.id === 'sub-' + r.sec.id; el.classList.toggle('open', open); if (open) $$('a', el).forEach(a => a.classList.toggle('on', a.dataset.r === r.sub)); });
